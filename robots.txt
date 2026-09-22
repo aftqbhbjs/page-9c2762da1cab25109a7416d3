@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yp72xa.cn/sitemap.xml
